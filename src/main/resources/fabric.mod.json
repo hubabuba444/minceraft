@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "radiomusicmod",
+	"version": "${version}",
+	"name": "RadioMusicMod",
+	"description": "Mod do radia z satelitami i oknami czasowymi.",
+	"authors": [
+		"Me!"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/radiomusicmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"radiomusic.radiomusicmod.RadioMusicMod"
+		]
+	},
+	"mixins": [
+		"radiomusicmod.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.2",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
