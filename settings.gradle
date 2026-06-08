@@ -1,0 +1,20 @@
+pluginManagement {
+	repositories {
+		mavenCentral()
+
+
+		// REPOZYTORIUM DLA SIMPLE VOICE CHAT
+		maven {
+
+			name = 'Fabric'
+			url = 'https://maven.fabricmc.net/'
+		}
+		// TEGO BRAKUJE - DODAJ TO PONIŻEJ:
+
+	}
+}
+
+// Should match your modid
+rootProject.name = 'radiomusicmod'
+include 'libs'
+
